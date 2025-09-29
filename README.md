@@ -10,12 +10,10 @@ Register success
 ### 2. login
 -login thành công trả về thông tin user
 ![Login](./img/image4.png)
-### 3. Logout
-![Cookie Auth Login](./img/image12.png)
-### 4. Profile
+### 3. Profile
 Test Profile
 ![Cookie Auth Login](./img/image5.png)
-### 5. Logout
+### 4. Logout
 ![Logout](./img/image6.png)
 không có quyền vào profile sau khi log out
 ![Logout](./img/image7.png)
